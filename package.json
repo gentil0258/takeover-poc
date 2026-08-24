@@ -4,6 +4,7 @@
   "description": "PoC for Subdomain Takeover",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "build": "echo 'No build step required'"
   }
 }
