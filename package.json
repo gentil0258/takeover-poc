@@ -1,0 +1,9 @@
+{
+  "name": "poc-app",
+  "version": "1.0.0",
+  "description": "PoC for Subdomain Takeover",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
